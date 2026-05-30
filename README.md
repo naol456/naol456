@@ -14,7 +14,7 @@
   <br>
 
   <h3>🛠️ Technologies I Work With</h3>
-  <img src="https://skillicons.dev/icons?i=react,bootstrap,nodejs,python,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=react,,nodejs,python,git,github,vscode" />
 
   <br><br>
 
