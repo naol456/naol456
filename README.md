@@ -1,24 +1,32 @@
-&#x20;\<div align="center">
 
-&#x20; \<h1>NAOL DANIEL\</h1>
+# 👋 Hi, I'm NAOL DANIEL
 
-&#x20; \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=I](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=28\&duration=3000\&pause=1000\&color=00FF88\&center=true\&vCenter=true\&width=600\&lines=I)'m+Full+Stack+Developer" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=I'm+Full+Stack+Developer" />
+</p>
 
-\<br>\<br>
+<p align="center">
+  Passionate developer building modern and responsive web applications.
+</p>
 
-&#x20; \<p>Passionate developer building modern and responsive web applications.\</p>
+<p align="center">
+  🌐 <a href="https://naolsportifolio.vercel.app/"><strong>Visit My Portfolio 🚀</strong></a>
+</p>
 
-&#x20; \<p>     🌐 \<a href="[https://naolsportifolio.vercel.app/](https://naolsportifolio.vercel.app/)" target="\_blank">       \<strong>Visit My Portfolio\</strong>     \</a>   \</p>
+---
 
-&#x20; \<br>
+### 🛠️ Technologies I Work With
 
-&#x20; \<h3>🛠️ Technologies I Work With\</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,python,git,github,vscode" />
+</p>
 
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,python,git,github,vscode](https://skillicons.dev/icons?i=react,nodejs,python,git,github,vscode)" />
+---
 
-\<br>\<br>
+### 📊 My GitHub Statistics
 
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=naol456&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=naol456\&show_icons=true\&theme=tokyonight)" alt="GitHub Stats" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=naol456&show_icons=true&theme=tokyonight" />
+</p>
 
-\</div>
 
